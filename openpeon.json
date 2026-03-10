@@ -1,0 +1,655 @@
+{
+  "cesp_version": "1.0",
+  "name": "tropic-thunder",
+  "display_name": "Tropic Thunder",
+  "version": "1.0.0",
+  "description": "Iconic lines from the 2008 comedy Tropic Thunder.",
+  "author": {
+    "name": "Taylan Aydinli",
+    "github": "taylan"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "source_repo": "taylan/openpeon-tropic-thunder",
+  "homepage": "https://github.com/taylan/openpeon-tropic-thunder",
+  "icon": "icons/pack.png",
+  "tags": ["comedy", "movie-quotes", "tropic-thunder"],
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/002-im-a-lead-farmer-motherfucker.mp3",
+          "label": "I'm a lead farmer, motherfucker!",
+          "sha256": "2b1ea89f372e6492f41c980809373e37b538296bda495d6ca1e7a1f3af2be3b6"
+        },
+        {
+          "file": "sounds/003-want-some-get-some.mp3",
+          "label": "Want some? Get some!",
+          "sha256": "8e176bceac35befc40ba53ff158e88fb9b6522944190af0530e07d05793c07cd"
+        },
+        {
+          "file": "sounds/006-i-know-who-i-am.mp3",
+          "label": "I know who I am!",
+          "sha256": "838bcd06da9f064ff6be76c568008d620c7ae48d8b7a636302d4cf0c792f67c0"
+        },
+        {
+          "file": "sounds/053-i-hope-yall-like-hamburger-meat.mp3",
+          "label": "I hope y'all like hamburger meat.",
+          "sha256": "e2b2b843f142de90cffacb7eb1c35e8fa72ea0df9b42d5be50c87c1d9805d310"
+        },
+        {
+          "file": "sounds/085-okay-flaming-dragon-fuckface.mp3",
+          "label": "Okay, Flaming Dragon, fuckface.",
+          "sha256": "7a8c0487054d96f4a8f1a9e6324fdb104d30d55bb98495fbb0ac1c22caf89685"
+        },
+        {
+          "file": "sounds/104-drink-booty-sweat-baby.mp3",
+          "label": "Drink Booty Sweat, baby!",
+          "sha256": "c5bd714aae95fe4b36d219d7f6844938de9382af30a8a40be0d35726b7740681"
+        },
+        {
+          "file": "sounds/165-heres-my-motherfuckin-farm.mp3",
+          "label": "Here's my motherfuckin' farm!",
+          "sha256": "58f9c4df30e27c126336bd2c58c7b5cdbcbb6a6d9617043fb2a2b49a2eb910ed"
+        },
+        {
+          "file": "sounds/169-who-left-the-fridge-open.mp3",
+          "label": "Who left the fridge open?",
+          "sha256": "7b54119754e31fe47964271ac4333a7b7bd4d62d222d646226abff436746f888"
+        },
+        {
+          "file": "sounds/401-i-wrote-the-book.mp3",
+          "label": "Sergeant Four Leaf Tayback. I wrote the book.",
+          "sha256": "7da59cfb9c29a47443db65862906bed43d10cf29c394439247f3d0fbe35f3176"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/007-script-reads-me.mp3",
+          "label": "I don't read the script. The script reads me.",
+          "sha256": "399b8e4476cf23903c498913e1b656aec09dd61c6a3e742fbb60b1fa96d8cd8d"
+        },
+        {
+          "file": "sounds/008-you-play-ball-we-play-ball.mp3",
+          "label": "You play ball, we play ball.",
+          "sha256": "79b7f39cde85c544dba444fed8bc8ece7e8f030679957619e8a9887a7a4bf834"
+        },
+        {
+          "file": "sounds/011-dude-playing-a-dude.mp3",
+          "label": "I'm a dude playing a dude disguised as another dude.",
+          "sha256": "50a8ef88b0fc738762587ab91c0a06b4da4c7fa2a2d9703551f08130b1d8a857"
+        },
+        {
+          "file": "sounds/056-excited-about-my-foods.mp3",
+          "label": "I get excited about my foods, man.",
+          "sha256": "4a30395d5eb6a6b4c854cb30e0aa2ecb0458e5ee6a23b95b25e0daf2e1a1d0fd"
+        },
+        {
+          "file": "sounds/061-shut-up-do-my-job.mp3",
+          "label": "Now shut the fuck up, and let me do my job!",
+          "sha256": "82510873b22098afe484343754fdae60d27de36164ddad51318cdf43b669494c"
+        },
+        {
+          "file": "sounds/073-universe-is-talking.mp3",
+          "label": "The universe is talking to us right now.",
+          "sha256": "dd91b7ae41e4c9ca8ecd78384a41007bdc28ac01a736a44728ee41379956b16e"
+        },
+        {
+          "file": "sounds/084-you-spank-that-ass-les.mp3",
+          "label": "You spank that ass, Les.",
+          "sha256": "d1914a66b8c4dcfb7288d84761ef9d075bdac378830352b9f040b9f87514087e"
+        },
+        {
+          "file": "sounds/104-drink-booty-sweat-baby.mp3",
+          "label": "Drink Booty Sweat, baby!",
+          "sha256": "c5bd714aae95fe4b36d219d7f6844938de9382af30a8a40be0d35726b7740681"
+        },
+        {
+          "file": "sounds/136-yes.mp3",
+          "label": "Yes.",
+          "sha256": "84b6c53425d56eaaceb8d042e3e9003fdbb2c7f9b759de9b9f19df176df28b78"
+        },
+        {
+          "file": "sounds/188-no-its-simple-as-pie-man.mp3",
+          "label": "No! It's simple as pie, man.",
+          "sha256": "9b303a0a7b924de29bec1b577baecf41f24875ca374f7ec0fc5b77e63de2c837"
+        },
+        {
+          "file": "sounds/332-everyones-gay-once-in-a-while.mp3",
+          "label": "Man, everyone's gay once in a while.",
+          "sha256": "7b1272c8efd43f065fb64cd9b84497f920aca537bad8c1846c7a83ac10b0917f"
+        },
+        {
+          "file": "sounds/385-incredible-opportunity.mp3",
+          "label": "We've been handed an incredible opportunity here, Peck.",
+          "sha256": "84145bd5ea1bc4e30db4d5589f2ff3eb58c46354374501833ded041278749a74"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/002-im-a-lead-farmer-motherfucker.mp3",
+          "label": "I'm a lead farmer, motherfucker!",
+          "sha256": "2b1ea89f372e6492f41c980809373e37b538296bda495d6ca1e7a1f3af2be3b6"
+        },
+        {
+          "file": "sounds/012-big-dick-playa.mp3",
+          "label": "Big dick playa!",
+          "sha256": "ceb2f91500c4fc8a8b9ba7bacd37b56a3d64b6d57da55ba901f6cc489765c397"
+        },
+        {
+          "file": "sounds/014-nutless-monkey.mp3",
+          "label": "A nutless monkey could do your job.",
+          "sha256": "9d054169cdfbd5f5e7a962a2b561410a7171a104ffc739ae948029f70e0c4947"
+        },
+        {
+          "file": "sounds/016-shredded-julienne-salad.mp3",
+          "label": "You more shredded than a julienne salad, man.",
+          "sha256": "eb80a1d3cf42e2bd86a22661a84d4132bd28b73218c690e042d27e9a49117e44"
+        },
+        {
+          "file": "sounds/050-not-bad-cockburn.mp3",
+          "label": "Not bad, Cockburn!",
+          "sha256": "9bf1dd0610fb895fe9a8e51c17f42b7fcd29816261d4cb619f287a9e139a0794"
+        },
+        {
+          "file": "sounds/065-get-drunk-take-credit.mp3",
+          "label": "Now, go get drunk and take credit at all the parties.",
+          "sha256": "9f49453c9f4d5a6bdf6fc8f9068cfcbc4d8c9c37125435c703ddb4210015b74d"
+        },
+        {
+          "file": "sounds/165-heres-my-motherfuckin-farm.mp3",
+          "label": "Here's my motherfuckin' farm!",
+          "sha256": "58f9c4df30e27c126336bd2c58c7b5cdbcbb6a6d9617043fb2a2b49a2eb910ed"
+        },
+        {
+          "file": "sounds/166-big-ass-titties.mp3",
+          "label": "Big ass titties!",
+          "sha256": "c538a0fcbc3ad38eb8f239418153dc9358a283fd9c303d0a318993244fa95d72"
+        },
+        {
+          "file": "sounds/353-no-more-bitch-miles.mp3",
+          "label": "No more frequent flier bitch miles for my boy!",
+          "sha256": "48de4a60770f8cc4b6eedd3d977e93b8960fbe75c377f7575ce80e30f4c47d64"
+        },
+        {
+          "file": "sounds/354-playaaa.mp3",
+          "label": "Playaaa!",
+          "sha256": "4c81a14e8ad9110428e2062e368a52017faa3e760d3b24669b3751ee29d47f50"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/004-suck-my-unit.mp3",
+          "label": "Suck my unit!",
+          "sha256": "d6cbff88f8b049ea4daa02d4c3b14e1d1390103b228e680f04e161e276d54aff"
+        },
+        {
+          "file": "sounds/017-never-go-full-retard.mp3",
+          "label": "Everybody knows you never go full retard.",
+          "sha256": "fa70f25d0f3c6077601810ff41b131e35ffbc73b670f5008fc2659e3384ed3d9"
+        },
+        {
+          "file": "sounds/018-you-went-full-retard-man.mp3",
+          "label": "You went full retard, man.",
+          "sha256": "3f0d2239c98850e6f189058e3965273376a00b1672eb73630ebac236ec77f63b"
+        },
+        {
+          "file": "sounds/019-mother-nature-pissed-pantsuit.mp3",
+          "label": "Mother nature just pissed her pantsuit!",
+          "sha256": "8fcbbfbe54bd1d8eda0d537ccb9f67932b948b874b95857a79ac7b681b13c0d3"
+        },
+        {
+          "file": "sounds/021-thats-c4-dipshit.mp3",
+          "label": "That's C-4, dipshit! Put that back!",
+          "sha256": "4d7e1de7ba0425401c511ed6e4bfb1f4a5b2bd397e4c2a0256b3d73a141ebfc4"
+        },
+        {
+          "file": "sounds/030-pump-your-brakes-kid.mp3",
+          "label": "Pump your brakes, kid. That man's a national treasure.",
+          "sha256": "f925c99f874af7bb79472688f9041727326738f9a9185956393bed34afa4138b"
+        },
+        {
+          "file": "sounds/044-you-shit-the-money-bed-my-friend.mp3",
+          "label": "You shit the money-bed, my friend.",
+          "sha256": "16c9d76673c4b872621e06ec451d8d159e956bd695186a10a3a2a121221c1cae"
+        },
+        {
+          "file": "sounds/055-aint-nothing-but-a-thang.mp3",
+          "label": "Ain't nothing but a thang.",
+          "sha256": "ca0430c9f7dfd99b5194cd6da325386eb3797f0081ac7df8ec56c7dad8a19095"
+        },
+        {
+          "file": "sounds/062-thats-physics-its-inevitable.mp3",
+          "label": "That's physics. It's inevitable.",
+          "sha256": "733604cb151246e4131db2a0e7c3d6c0831559018d1414bb12f42a8e0c10c143"
+        },
+        {
+          "file": "sounds/071-your-fault-limey-fuck.mp3",
+          "label": "This is your fault, you limey fuck!",
+          "sha256": "be39e04475b0cae901d8421193e22e9e0846864153d0b516e42dcc27ab5bec3c"
+        },
+        {
+          "file": "sounds/094-im-sorry-a-dingo-ate-your-baby.mp3",
+          "label": "I'm sorry a dingo ate your baby.",
+          "sha256": "520f5a06d8aa0421cb727803f8dcb1bb88a7891d0eb4453352f0bed26a7e2961"
+        },
+        {
+          "file": "sounds/115-just-call-it-man.mp3",
+          "label": "Just call it, man!",
+          "sha256": "94ef5c80b08b9a4f991f157a2a4d3d1bd3367428b5aabd52266a9eb61463f36b"
+        },
+        {
+          "file": "sounds/131-you-have-no-idea-where-youre-going.mp3",
+          "label": "You have no idea where you're going!",
+          "sha256": "ed25c8afe1e4c04625aa68db81d9a393b0d89fc336fde7002c9b7de729a6619c"
+        },
+        {
+          "file": "sounds/146-anything-i-fucking-say-is-a-lie.mp3",
+          "label": "Don't listen to me! Anything I fucking say is a lie!",
+          "sha256": "8cf4e63c9be9a8c863645358b98996acb9fd90d3bd3ac4017f1b0c072588ffcb"
+        },
+        {
+          "file": "sounds/161-no-criss-angel-mindfreak.mp3",
+          "label": "Ain't no Criss Angel Mindfreak, David Blaine trapdoor horseshit jumping off here!",
+          "sha256": "9ae73f66abd2e4f43130d494b1773d207e0c0afe0990902c3dc2e827c1bb21d1"
+        },
+        {
+          "file": "sounds/164-never-go-full-retard.mp3",
+          "label": "Never go full retard.",
+          "sha256": "416c4fa40e2ce4677be7ec7e89a20e13efaec7447862463b2130c1b39d3c4199"
+        },
+        {
+          "file": "sounds/175-yo-this-motherfuckers-dead.mp3",
+          "label": "Yo, asshole! This motherfucker's dead!",
+          "sha256": "0340979a99d0cb0aeb12c72dca425369f1951ac8e8cd8be32017f240f7501c2c"
+        },
+        {
+          "file": "sounds/199-the-dude-who-dont-know.mp3",
+          "label": "You the dude who don't know what dude he is!",
+          "sha256": "c091cee6e9177503a29735a460a32af03f1620457d65e1bf4572ccef92d76d7e"
+        },
+        {
+          "file": "sounds/236-were-lost-were-super-lost-man.mp3",
+          "label": "Goddammit! We lost, we super fucking lost, man!",
+          "sha256": "5c27958f534182f40a3eb3c8f4e2cbe82e8abd38182447afe1eaaf9ac163fb04"
+        },
+        {
+          "file": "sounds/247-smelled-like-bologna.mp3",
+          "label": "That smelled just like bologna for some reason.",
+          "sha256": "55821516635cf09f251900af1fe4cd89ff17c7484804e222250ed099c8cf6969"
+        },
+        {
+          "file": "sounds/250-aint-reprogramming-a-vcr.mp3",
+          "label": "Daggummit, Blamtucky, I ain't re-programming a VCR!",
+          "sha256": "f570ec9655b41fa1b98bda90b81f0f10f0a9f93f777b202b2e37027fe7fa69c1"
+        },
+        {
+          "file": "sounds/272-i-aint-got-a-go-go-good-brain.mp3",
+          "label": "I ain't got a go-go-good brain.",
+          "sha256": "c781564479bb6010d76e0660d121af3cfdb9a573d60eb36574d1fd8dfa80726b"
+        },
+        {
+          "file": "sounds/286-felt-really-retarded.mp3",
+          "label": "I actually felt retarded, like really retarded.",
+          "sha256": "30ef6b735295ab551c9ba1b8f61dabcfa80ffda7261c6ac70cb03231848e5c33"
+        },
+        {
+          "file": "sounds/309-not-feeling-good-skin-hurts.mp3",
+          "label": "I'm not feeling so good right now. My skin hurts!",
+          "sha256": "e5d07d8183da9b834e1df73d4259cb173d4c27acc4bc206abc6473718df86e24"
+        },
+        {
+          "file": "sounds/318-what-the-fuck.mp3",
+          "label": "What the fuck!?",
+          "sha256": "6c095919203de045301aae36d42116a09db40d45216f9701fee8cbc23a4f61a7"
+        },
+        {
+          "file": "sounds/381-dont-scare-me.mp3",
+          "label": "Jesus Christ, Tugg! Man, don't scare me like that!",
+          "sha256": "bebe60998a9afb612535000b37610229e0c095207cc8ba0ec622781009d3a2e3"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/024-what-do-you-mean-you-people.mp3",
+          "label": "What do you mean, 'you people'?",
+          "sha256": "649c21b9868a1e1258634abcfdab2fd41db2934c13236e661927df20a131d2e6"
+        },
+        {
+          "file": "sounds/026-diet-coke.mp3",
+          "label": "Diet Coke!",
+          "sha256": "dbf093d1f88424df9c700c6f32103c28df3f80ed6916af616cac7456f353d98a"
+        },
+        {
+          "file": "sounds/096-what-do-you-mean-you-people.mp3",
+          "label": "What do YOU mean, 'you people'?",
+          "sha256": "1dfe690f792ba8ae56ff6cfe09d9a638dd9e98f28c176f588f48899f2b514be5"
+        },
+        {
+          "file": "sounds/110-what-the-hell-does-that-even-mean.mp3",
+          "label": "What the hell does that even mean?",
+          "sha256": "afa5af298a951706053a65f684b10dda54bd84eee8e309deb1702e60049b79bf"
+        },
+        {
+          "file": "sounds/117-speak-american.mp3",
+          "label": "I need some dudes up here who speak American, God damn it!",
+          "sha256": "903d18bc02766e5015d10002d884e2986507270dae93a22ec869967dd30a905e"
+        },
+        {
+          "file": "sounds/128-who-in-crikey-fuck-is-half-squat.mp3",
+          "label": "Who in crikey fuck is 'Half Squat'?",
+          "sha256": "272630861328008a2f5f61a22c03ad395c99191cfb33f3eb0e26d9ddc7fe5936"
+        },
+        {
+          "file": "sounds/186-master-blaster.mp3",
+          "label": "'Bout you, master blaster?",
+          "sha256": "5d878998a0cecffb228894e7c73af667df55d1eafc9ef5f43a238c4e865a9251"
+        },
+        {
+          "file": "sounds/205-you-got-time-for-your-agent.mp3",
+          "label": "You got time for your agent?",
+          "sha256": "17527a5c7fc4cd5b47de4ac324484720e9c67fc4e28544c93bb5ffd70a7a5bcc"
+        },
+        {
+          "file": "sounds/237-going-potty-hold-my-dick.mp3",
+          "label": "I'm going potty. You want to hold my dick?",
+          "sha256": "b868ceea341d735ce3ad359ccb5d9ddf8c9133c19b41d8b312fa396d291ed39c"
+        },
+        {
+          "file": "sounds/251-focus-up-motherfucker.mp3",
+          "label": "You're going to focus up now, motherfucker, and say it!",
+          "sha256": "3100ead7c3258c343ab851428b8879a30b230644b4a1f48b4f53c4e2c20cd1ef"
+        },
+        {
+          "file": "sounds/317-now-show-me-where-the-drugs-are.mp3",
+          "label": "Now show me where the drugs are.",
+          "sha256": "290aa05cc74f88c5d70d66a73de9e3952e14ef581365a25c4b124ae362cfd8d8"
+        },
+        {
+          "file": "sounds/378-what-the-hell-is-going-on.mp3",
+          "label": "Dude, dude, what the hell is going on here? Where are we?",
+          "sha256": "41776f508c346e5bf2f365d7dc5710cae3b294aa45a3523ea5e574e552f8d697"
+        },
+        {
+          "file": "sounds/393-hows-it-going-with-that-map-chief.mp3",
+          "label": "How's it going with that map, chief?",
+          "sha256": "407f4f6f9f4822c867f275295517d93d28ac578e36236af14315c9a6e5be79f5"
+        },
+        {
+          "file": "sounds/411-huh.mp3",
+          "label": "Huh!?",
+          "sha256": "8427dcae35c2a8ce62a4066ab09ceccf3610afa58c60b20b413ba60cdaa71bd3"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/028-dont-negotiate-with-terrorists.mp3",
+          "label": "We don't negotiate with terrorists.",
+          "sha256": "13e06a1ed5607c438826c0c61e7baf2ed3b1793e239b1e44542e2e437bf0992a"
+        },
+        {
+          "file": "sounds/029-ungodly-firestorm.mp3",
+          "label": "I will rain down an ungodly fucking firestorm upon you!",
+          "sha256": "407c6e54324b909cebb05eab741af4292246b95d95f30bb5ad91ad3c28884b2f"
+        },
+        {
+          "file": "sounds/030-pump-your-brakes-kid.mp3",
+          "label": "Pump your brakes, kid. That man's a national treasure.",
+          "sha256": "f925c99f874af7bb79472688f9041727326738f9a9185956393bed34afa4138b"
+        },
+        {
+          "file": "sounds/080-scorched-earth.mp3",
+          "label": "I'm talking scorched earth, motherfucker!",
+          "sha256": "f3704fe09a32890b736cce47e98ff02bd12a2917462f75c79c9520922f567af9"
+        },
+        {
+          "file": "sounds/081-i-will-massacre-you.mp3",
+          "label": "I will massacre you!",
+          "sha256": "5da7d7c8dcd0615bdfb733163a2dcfae8ad4cc5e3859bb6db9b1033a5c51e8d4"
+        },
+        {
+          "file": "sounds/097-four-hundred-years.mp3",
+          "label": "For four hundred years, that word has kept us down.",
+          "sha256": "a5093fec5b88a2c38943f25a7c913c9346f0316b4389c9018f166d03f32fb451"
+        },
+        {
+          "file": "sounds/109-hot-tired-stinks.mp3",
+          "label": "Hey, fellas... it's hot! We're tired! It stinks!",
+          "sha256": "025c0054a9e8f3db9771ac80847a945c6b705d3487f2b81d2c82dca0d100c576"
+        },
+        {
+          "file": "sounds/144-strap-me-to-a-tree.mp3",
+          "label": "If you guys wanna make it through this thing, you gotta strap me to a tree!",
+          "sha256": "4c30e60fb89f8344314d7a1fb8d7a043c29b369c51291730a456bb77bd6c4d0b"
+        },
+        {
+          "file": "sounds/146-anything-i-fucking-say-is-a-lie.mp3",
+          "label": "Don't listen to me! Anything I fucking say is a lie!",
+          "sha256": "8cf4e63c9be9a8c863645358b98996acb9fd90d3bd3ac4017f1b0c072588ffcb"
+        },
+        {
+          "file": "sounds/174-trail-donkeys.mp3",
+          "label": "'Cause we're tired of being your trail donkeys!",
+          "sha256": "f9b160fafcfeb0648583570980f83b02d0a4eb8ae08c85517d756790d64f1629"
+        },
+        {
+          "file": "sounds/211-i-will-fuck-you-up.mp3",
+          "label": "I will fuck you up!",
+          "sha256": "ee906967a649d5518a7b6a0c87d4b1f4bd41da362b874ca64a4822729cd1c7f2"
+        },
+        {
+          "file": "sounds/224-were-supposed-to-be-a-unit.mp3",
+          "label": "We're supposed to be a unit!",
+          "sha256": "bc65f45a38b7e88456ecda2a76d3beb9846c3b98957f0568ff41d66f274ff56b"
+        },
+        {
+          "file": "sounds/227-simple-jack-belong-to-us-now.mp3",
+          "label": "Simple Jack belong to us now.",
+          "sha256": "5ad7874479cc515eaec028715e6abbad7fc138dfde8f452a4cc938575bfc9fcd"
+        },
+        {
+          "file": "sounds/261-aint-nobody-doing-nothing-to-no-one.mp3",
+          "label": "Ain't nobody doing nothing to no one or body!",
+          "sha256": "1a6ed3f0202e9f0b2fff90c6bb30eac2e57682b36f419e8367075f64319123ea"
+        },
+        {
+          "file": "sounds/262-you-want-to-step-on-a-real-landmine.mp3",
+          "label": "You want to step on a real landmine? You wanna die?",
+          "sha256": "e98ea0c142948ccfefee964de99c901e51d1ccfe528d71d28fcf7370f848bf8f"
+        },
+        {
+          "file": "sounds/395-thats-lunch.mp3",
+          "label": "Alright, that's lunch. Coming back to the same scene afterwards.",
+          "sha256": "d346541f394b1e4ea39f8f7481dfe24ae25ef15589807a37bddac0ad4440944f"
+        }
+      ]
+    },
+    "session.end": {
+      "sounds": [
+        {
+          "file": "sounds/032-dont-drop-character.mp3",
+          "label": "Man, I don't drop character till I done the DVD commentary.",
+          "sha256": "81784b278d056a8689440c0427f789fc4b103c8f45cb4b3401b7613c3fe05f76"
+        },
+        {
+          "file": "sounds/034-could-you-find-out-who-that-was.mp3",
+          "label": "Could you find out who that was?",
+          "sha256": "c16e1c10c29280b58412506ddf13e3ac2b0dc605bed5b9bd5dc3cfc142f5a2bb"
+        },
+        {
+          "file": "sounds/065-get-drunk-take-credit.mp3",
+          "label": "Now, go get drunk and take credit at all the parties.",
+          "sha256": "9f49453c9f4d5a6bdf6fc8f9068cfcbc4d8c9c37125435c703ddb4210015b74d"
+        },
+        {
+          "file": "sounds/395-thats-lunch.mp3",
+          "label": "Alright, that's lunch. Coming back to the same scene afterwards.",
+          "sha256": "d346541f394b1e4ea39f8f7481dfe24ae25ef15589807a37bddac0ad4440944f"
+        }
+      ]
+    },
+    "task.progress": {
+      "sounds": [
+        {
+          "file": "sounds/003-want-some-get-some.mp3",
+          "label": "Want some? Get some!",
+          "sha256": "8e176bceac35befc40ba53ff158e88fb9b6522944190af0530e07d05793c07cd"
+        },
+        {
+          "file": "sounds/036-we-are-trained-actors-motherfucker.mp3",
+          "label": "And, we are trained actors, motherfucker!",
+          "sha256": "af4ba738352308353ae4058cba4832cad6fc940e929cb7baae5c48c98e5a02c7"
+        },
+        {
+          "file": "sounds/038-jackets-on-im-out-the-door.mp3",
+          "label": "Jacket's on, I'm out the door!",
+          "sha256": "3ff2178d0416417a5513beb100ef24ca8dd5315a0fd187e24e9da2b2e3fdd7e9"
+        },
+        {
+          "file": "sounds/098-lotta-tryin.mp3",
+          "label": "Took a whole lotta tryin' just to get up that hill.",
+          "sha256": "c1540a5a531a6a60e7c0019b6feb8dc1a897f5c0666c94737a3aceb45e347d7a"
+        },
+        {
+          "file": "sounds/114-lets-make-lemonade.mp3",
+          "label": "Let's, let's make lemonade. Let's go to work. Still rolling!",
+          "sha256": "52519d327d1039022a7b2f77bab4ea3f04c008ff79f217b5491411cbb69d622c"
+        },
+        {
+          "file": "sounds/251-focus-up-motherfucker.mp3",
+          "label": "You're going to focus up now, motherfucker, and say it!",
+          "sha256": "3100ead7c3258c343ab851428b8879a30b230644b4a1f48b4f53c4e2c20cd1ef"
+        },
+        {
+          "file": "sounds/293-bag-and-tag.mp3",
+          "label": "Come on, let's bag and tag the bastard and get back to the hotel.",
+          "sha256": "c022f6fc23ec0e1c7fa3a0f1b4542b41fa722df330de11f9799c9772047a84ee"
+        },
+        {
+          "file": "sounds/369-cherry-fuck-snake-and-nape.mp3",
+          "label": "Listen, you cherry fuck, you call in that snake and nape, and get us some boom boom NOW!",
+          "sha256": "f1994f76311add49ef578c79fa12754af08589bd04a154e82e8bc83eedd75b47"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/030-pump-your-brakes-kid.mp3",
+          "label": "Pump your brakes, kid. That man's a national treasure.",
+          "sha256": "f925c99f874af7bb79472688f9041727326738f9a9185956393bed34afa4138b"
+        },
+        {
+          "file": "sounds/040-step-back-fuck-your-face.mp3",
+          "label": "First, take a big step back and literally fuck your own face!",
+          "sha256": "001ed73a177b8ad7a010ae3e66a0c52edcbdb207c1fb099cad38f759e3f5859a"
+        },
+        {
+          "file": "sounds/042-that-shit-aint-funny.mp3",
+          "label": "That shit ain't funny.",
+          "sha256": "546b00d6b6d13a3be67857ebf94f271c51dccf0e19d26347f6d69bfcc2431079"
+        },
+        {
+          "file": "sounds/043-stop-tailgating-me.mp3",
+          "label": "Stop tailgating me, you pasty tea bag!",
+          "sha256": "d80fbe7272072ff36feb12e47dafc22375bccabfc60739fa2f45321be4e4026e"
+        },
+        {
+          "file": "sounds/061-shut-up-do-my-job.mp3",
+          "label": "Now shut the fuck up, and let me do my job!",
+          "sha256": "82510873b22098afe484343754fdae60d27de36164ddad51318cdf43b669494c"
+        },
+        {
+          "file": "sounds/069-hit-the-director.mp3",
+          "label": "Hit that director in the face, really fucking hard!",
+          "sha256": "8107890e7b9d54df29346af6560a87bd0dbdccf98373d6b9316072068d91ac89"
+        },
+        {
+          "file": "sounds/081-i-will-massacre-you.mp3",
+          "label": "I will massacre you!",
+          "sha256": "5da7d7c8dcd0615bdfb733163a2dcfae8ad4cc5e3859bb6db9b1033a5c51e8d4"
+        },
+        {
+          "file": "sounds/092-excuse-me-kangaroo-jack.mp3",
+          "label": "Excuse me, Kangaroo Jack.",
+          "sha256": "e77b6b1af47037d4673e8fd1c51845bb2665205ac64d648daeaa1c9593f26b18"
+        },
+        {
+          "file": "sounds/103-i-love-tha-pussy.mp3",
+          "label": "I love tha pussy, aight?",
+          "sha256": "f288cfe2c208fde428814811ce12338351a7cee232d8e45d4ef12f8aee4792f3"
+        },
+        {
+          "file": "sounds/129-chill-alright-just-chill-it.mp3",
+          "label": "Chill! Alright? Just chill it!",
+          "sha256": "5197a4f5e7f09b5ad8d40278828112f1dbe74393e2f870df4c87a1d70e48762c"
+        },
+        {
+          "file": "sounds/142-no-fucking-jelly-beans.mp3",
+          "label": "No you can't have any fucking jelly beans!",
+          "sha256": "204506248d8938d9e83f1c2a6b2ebdd552684b14823909049d486eda05046bf0"
+        },
+        {
+          "file": "sounds/152-your-mothers-a-cankerous-whore.mp3",
+          "label": "Your mother's a cankerous whore!",
+          "sha256": "4e3062a729e33a6a170d25592b23ad68f1b943d40a7121a85b69c93bbd4c79b1"
+        },
+        {
+          "file": "sounds/211-i-will-fuck-you-up.mp3",
+          "label": "I will fuck you up!",
+          "sha256": "ee906967a649d5518a7b6a0c87d4b1f4bd41da362b874ca64a4822729cd1c7f2"
+        },
+        {
+          "file": "sounds/237-going-potty-hold-my-dick.mp3",
+          "label": "I'm going potty. You want to hold my dick?",
+          "sha256": "b868ceea341d735ce3ad359ccb5d9ddf8c9133c19b41d8b312fa396d291ed39c"
+        },
+        {
+          "file": "sounds/257-enough-insubordination.mp3",
+          "label": "Alright, that's enough of this insubordination!",
+          "sha256": "0239cfe4ee85151ef0b1f5e585aa4313c1494f0ba725543c563dccdbaf0c58a6"
+        },
+        {
+          "file": "sounds/258-fuck-you.mp3",
+          "label": "Fuck you!",
+          "sha256": "0e40fa9bc70866e01524ca2e646654805b6e8fd1d7c5cf966e2eeccbd427ca1c"
+        },
+        {
+          "file": "sounds/261-aint-nobody-doing-nothing-to-no-one.mp3",
+          "label": "Ain't nobody doing nothing to no one or body!",
+          "sha256": "1a6ed3f0202e9f0b2fff90c6bb30eac2e57682b36f419e8367075f64319123ea"
+        },
+        {
+          "file": "sounds/283-peanut-gallery.mp3",
+          "label": "Enough from the peanut gallery!",
+          "sha256": "b91685a7c11548456a77dab477858ce28569be50242cddcc656f9701628efdc8"
+        },
+        {
+          "file": "sounds/284-bullshit-chump-move.mp3",
+          "label": "That's fucking bullshit! It's a chump move.",
+          "sha256": "8c268a188cc278ff99aa7c1834faa0cb9ae203b739038848c900073b81d5d6e8"
+        },
+        {
+          "file": "sounds/348-fuckstick-im-busy.mp3",
+          "label": "Look, fuckstick, I'm incredibly busy. So why don't you get the hell outta here before I snap your dick off.",
+          "sha256": "79f35e9a5183a5a9e90cced4c6c721d5ee0ca241ce96adc173846dca06902295"
+        },
+        {
+          "file": "sounds/384-youre-asking-if-im-serious.mp3",
+          "label": "You're asking if I'm SERIOUS?",
+          "sha256": "73d1b325e2b0fcfb35c9cecb6013e69d3f216db0997f5fd9c4d63c446c45c138"
+        }
+      ]
+    }
+  }
+}
